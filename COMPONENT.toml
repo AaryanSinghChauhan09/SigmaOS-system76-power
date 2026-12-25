@@ -8,10 +8,10 @@ description = "Hybrid GPU and power-profile manager — battery/balanced/perform
 upstream = []
 
 [contract]
-provides = ["power-profiles","gpu-mode-switching" "platform-profile"]
+provides = ["power-profiles", "gpu-mode-switching", "platform-profile"]
 depends_on = ["SigmaOS-kernel"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "21 AAA tests (detect/set/dry-run/gpu-mode/auto/json fixture-sysfs); fmt/clippy clean; CLI smoke-tested on fixture sysroot"
+next_milestone = "acpi_call/platform_profile fallback for non-ACPI platforms, PRIME render-offload env management, systemd daemon unit + udev rules"
