@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-system76-power"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode planning (system76-power-inspired)"
+upstream = []
+
+[contract]
+provides = ["power-profiles","gpu-mode-switching" "platform-profile"]
+depends_on = ["SigmaOS-kernel"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
