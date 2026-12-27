@@ -77,7 +77,7 @@ impl GpuMode {
         match s.to_ascii_lowercase().as_str() {
             "integrated" | "igpu" => Some(Self::Integrated),
             "hybrid" => Some(Self::Hybrid),
-            "nvidia" | "dGPU" | "dgpu" | "discrete" => Some(Self::Nvidia),
+            "nvidia" | "dgpu" | "discrete" => Some(Self::Nvidia),
             _ => None,
         }
     }
