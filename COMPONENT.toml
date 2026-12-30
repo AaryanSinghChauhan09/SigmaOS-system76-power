@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-system76-power"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode planning (system76-power-inspired)"
