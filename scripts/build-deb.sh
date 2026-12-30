@@ -75,7 +75,9 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: system76-style power profile manager
- sigmaos-power selects battery/balanced/performance power profiles and GPU modes, with optional AC-state daemon policy, for SigmaOS laptops.
+ sigmaos-power selects battery/balanced/performance power
+ profiles and GPU modes, with optional AC-state daemon policy,
+ for SigmaOS laptops.
 CTL
 
 
