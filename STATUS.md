@@ -27,14 +27,10 @@
 ## What's next
 
 - **Declared maturity:** `Beta`
-- **Test evidence:** 11 AAA tests (detect/set/dry-run/gpu-mode/auto/
-  json against fixture sysfs) + scaffold suite; fmt/clippy clean;
-  CLI smoke-tested on a fixture sysroot.
-- Next milestones: `acpi_call`/vendor fallback for non-ACPI
-  platforms, PRIME render-offload env management, systemd daemon
-  unit + udev rules.
-- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state +
-  fleet connections), `COMPONENT.toml` (contract), `README.md`,
-  `wiki/` (full docs).
+- **Next milestone:** acpi_call/platform_profile fallback for non-ACPI platforms, PRIME render-offload env management, systemd daemon unit + udev rules
+- **Test evidence:** 21 AAA tests (detect/set/dry-run/gpu-mode/auto/json fixture-sysfs); fmt/clippy clean; CLI smoke-tested on fixture sysroot
+- Declared next milestone: acpi_call/platform_profile fallback for non-ACPI platforms, PRIME render-offload env management, systemd daemon unit + udev rules
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->
