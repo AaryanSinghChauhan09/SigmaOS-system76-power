@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-system76-power
 - **Description:** Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode planning (system76-power-inspired)
-- **Implementation:** Rust — 4 source file(s), ~1339 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 4 source file(s), ~1339 LOC + 2 shell script(s), ~207 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: sync Cargo.toml description with manifest (2026-12-25)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
