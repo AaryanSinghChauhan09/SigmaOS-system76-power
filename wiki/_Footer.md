@@ -1,0 +1,1 @@
+**SigmaOS-system76-power** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-system76-power) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-system76-power/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
