@@ -1,6 +1,7 @@
 ## SigmaOS-system76-power
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-system76-power — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-system76-power — Regression Matrix
 - [SIGMAOS-SYSTEM76-POWER_Wiki](SIGMAOS-SYSTEM76-POWER_Wiki.md) — SigmaOS-SigmaOS-system76-power Component Wiki
 
