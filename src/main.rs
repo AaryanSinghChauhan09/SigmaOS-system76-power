@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-system76-power — thin CLI entry point.
 //!
 //! Usage:
